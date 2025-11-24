@@ -1,0 +1,20 @@
+[
+  {
+    "title": "War and Peace",
+    "author": "Leo Tolstoy",
+    "year_published": 1869,
+    "genre": "Historical Fiction"
+  },
+  {
+    "title": "Anna Karenina",
+    "author": "Leo Tolstoy",
+    "year_published": 1877,
+    "genre": "Romance, Satire"
+  },
+  {
+    "title": "Harry Potter and the Sorcerer's Stone",
+    "author": "J.K. Rowling",
+    "year_published": 1997,
+    "genre": "Fantasy"
+  }
+]

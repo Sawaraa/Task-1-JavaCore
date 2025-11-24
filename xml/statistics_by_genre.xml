@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?><statistics>
+  <item>
+    <value>Romance</value>
+    <count>3</count>
+  </item>
+  <item>
+    <value>Satire</value>
+    <count>2</count>
+  </item>
+  <item>
+    <value>Historical Fiction</value>
+    <count>1</count>
+  </item>
+  <item>
+    <value>Dystopian</value>
+    <count>1</count>
+  </item>
+  <item>
+    <value>Fantasy</value>
+    <count>1</count>
+  </item>
+  <item>
+    <value>Tragedy</value>
+    <count>1</count>
+  </item>
+  <item>
+    <value>Political Fiction</value>
+    <count>1</count>
+  </item>
+</statistics>
